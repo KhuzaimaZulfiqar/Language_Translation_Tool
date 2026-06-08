@@ -1,0 +1,25 @@
+# ─────────────────────────────────────────────────────────────────────────────
+# CodeAlpha Language Translation Tool — requirements.txt
+# ─────────────────────────────────────────────────────────────────────────────
+# Pin to minor versions for reproducibility.
+# Run: pip install -r requirements.txt
+
+# ── LLM / AI ─────────────────────────────────────────────────────────────────
+google-generativeai>=0.7.0,<1.0.0       # Gemini LLM for Agent 1 fallback & Agent 2 QA
+
+# ── Translation API ───────────────────────────────────────────────────────────
+deep-translator>=1.11.0,<2.0.0          # Google Translate wrapper (free tier)
+
+# ── GUI ───────────────────────────────────────────────────────────────────────
+customtkinter>=5.2.2,<6.0.0             # Modern Tkinter-based GUI framework
+pyperclip>=1.8.2,<2.0.0                 # Cross-platform clipboard access
+
+# ── Configuration ─────────────────────────────────────────────────────────────
+python-dotenv>=1.0.0,<2.0.0             # Load environment variables from .env
+
+# ── Dev / Testing (optional) ─────────────────────────────────────────────────
+# Uncomment these for a development install:
+# pytest>=8.0.0,<9.0.0
+# pytest-cov>=5.0.0,<6.0.0
+# ruff>=0.4.0,<1.0.0                    # Linter + formatter
+# mypy>=1.10.0,<2.0.0                   # Static type checker

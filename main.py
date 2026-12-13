@@ -1,5 +1,5 @@
 """
-Entry point for the CodeAlpha Language Translation Tool.
+Entry point for the  Language Translation Tool.
 
 Usage:
     python main.py

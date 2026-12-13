@@ -1,4 +1,4 @@
-# 🌐 CodeAlpha Language Translation Tool
+# Language Translation Tool
 
 > **Production-grade multi-agent translation system** powered by Google Gemini LLM and Google Translate API, wrapped in a polished CustomTkinter GUI.
 
@@ -246,4 +246,4 @@ MIT — free to use, modify, and distribute.
 
 ---
 
-*Built for the CodeAlpha Internship Program.*
+*Built for the project purpose*

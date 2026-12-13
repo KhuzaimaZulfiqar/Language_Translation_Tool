@@ -1,5 +1,5 @@
 # ─────────────────────────────────────────────────────────────────────────────
-# CodeAlpha Language Translation Tool — requirements.txt
+# Language Translation Tool — requirements.txt
 # ─────────────────────────────────────────────────────────────────────────────
 # Pin to minor versions for reproducibility.
 # Run: pip install -r requirements.txt
